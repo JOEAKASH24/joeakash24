@@ -9,7 +9,6 @@ body {
 }
 
 
-/* மேல் பகுதி மெனு (Navigation Bar) */
 nav {
     background-color: #000000;
     padding: 15px;
@@ -38,7 +37,6 @@ nav a:hover {
 }
 
 
-/* முக்கிய பெட்டி (Terminal Window Box) */
 .container {
     max-width: 800px;
     margin: 40px auto;
@@ -50,7 +48,6 @@ nav a:hover {
 }
 
 
-/* தலைப்புகள் (Headings) */
 h1, h2, h3 {
     color: #00ff41;
     text-shadow: 0 0 5px rgba(0, 255, 65, 0.6);
@@ -59,14 +56,12 @@ h1, h2, h3 {
 }
 
 
-/* தலைப்புகளுக்கு முன் டெர்மினல் குறியீடு சேர்க்க */
 h1::before {
     content: ">_ ";
     color: #00ff41;
 }
 
 
-/* பட்டன்கள் (Hacker Style Buttons) */
 .btn, button {
     display: inline-block;
     padding: 10px 20px;
@@ -90,7 +85,6 @@ h1::before {
 }
 
 
-/* Contact Form உள்ளீட்டுப் பெட்டிகள் */
 input, textarea {
     width: 100%;
     padding: 10px;
@@ -110,7 +104,6 @@ input:focus, textarea:focus {
 }
 
 
-/* பட்டியல் (Skills & Projects List) */
 ul {
     list-style-type: none;
     padding-left: 10px;
