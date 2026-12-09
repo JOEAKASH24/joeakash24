@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Navigation Bar -->
     <nav>
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
@@ -15,23 +16,19 @@
     </nav>
 
 
+    <!-- Main Contact Container -->
     <div class="container">
         <h1>Establish Connection</h1>
-        <p><strong>Email:</strong> joeakasha2009@gmail.com</p>
-        <p><strong>GitHub:</strong> https://github.com</p>
-
-
-        <h2>Send Encrypted Message</h2>
+        <p>Feel free to reach out directly through the secure channels below:</p>
         
-        <form action="https://formsubmit.joeakasha2009@gmail.com" method="POST">
-            <input type="text" name="name" placeholder="Enter your name..." required>
-            <input type="email" name="email" placeholder="Enter your email..." required>
-            <textarea name="message" rows="4" placeholder="Type your message..." required></textarea>
-            
-            <input type="hidden" name="_captcha" value="false">
-            
-            <button type="submit">Transmit Message</button>
-        </form>
+        <ul style="margin-top: 20px; line-height: 2;">
+            <li><strong>Email:</strong> <a href="mailto:your_email@gmail.com" style="color: #00ff41;">your_email@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com" target="_blank" style="color: #00ff41;">https://github.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="#" target="_blank" style="color: #00ff41;">Add your LinkedIn link here</a></li>
+        </ul>
+
+
+        <a href="mailto:your_email@gmail.com" class="btn">Send Direct Email</a>
     </div>
 </body>
 </html>
