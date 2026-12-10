@@ -4,13 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JOE AKASH A — // PROFILE</title>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- MATRIX RAIN BACKGROUND -->
-    <canvas id="matrix"></canvas>
 
     <!-- NAVBAR -->
     <nav>
@@ -38,23 +33,6 @@
         </div>
     </header>
 
-    <!-- MAIN CONTENT -->
-    <div class="container">
-
-        <div class="divider"></div>
-
-        <!-- TERMINAL INTRO -->
-        <div class="terminal">
-            <div class="log-line">> initializing profile v1.0 ... <span class="ok">[OK]</span></div>
-            <div class="log-line">> identity: JOE AKASH A ... <span class="ok">[VERIFIED]</span></div>
-            <div class="log-line">> location: Ramanathapuram, TN ... <span class="ok">[LOCKED]</span></div>
-            <div class="log-line">> threat level: <span class="warn">BEGINNER</span></div>
-            <div class="log-line">> status: LOADING SKILLS ...</div>
-        </div>
-
-        <div class="divider"></div>
-
-        <!-- SUMMARY CARD -->
         <div class="card">
             <h3>// PROFESSIONAL SUMMARY</h3>
             <p>Enthusiastic and adaptable individual with a strong academic foundation in
@@ -65,54 +43,9 @@
             <a href="about.html" class="btn">VIEW SKILLS & EDUCATION</a>
         </div>
 
-        <!-- QUICK STATS -->
-        <div class="stats-grid">
-            <div class="stat-card">
-                <span class="stat-icon">♟️</span>
-                <span class="stat-label">DISTRICT CHAMPION</span>
-            </div>
-            <div class="stat-card">
-                <span class="stat-icon">🥋</span>
-                <span class="stat-label">CERTIFIED KARATE</span>
-            </div>
-            <div class="stat-card">
-                <span class="stat-icon">🔐</span>
-                <span class="stat-label">CYBER SECURITY</span>
-            </div>
-        </div>
-
-    </div>
-
-    <!-- FOOTER -->
-    <footer>
+     <footer>
         <p><span>JOE//AKASH</span> &copy; 2026 — All systems operational</p>
-        <p class="footer-sub">// No logs. No traces.</p>
-    </footer>
-
-    <!-- MATRIX RAIN SCRIPT -->
-    <script>
-    const c = document.getElementById('matrix');
-    const ctx = c.getContext('2d');
-    c.width = innerWidth; c.height = innerHeight;
-    const chars = '01アカサタナハマヤラワ$#@%&';
-    const cols = c.width / 14;
-    const drops = Array(Math.floor(cols)).fill(1);
-
-    function draw() {
-        ctx.fillStyle = 'rgba(10,10,10,0.05)';
-        ctx.fillRect(0, 0, c.width, c.height);
-        ctx.fillStyle = '#ff0033';
-        ctx.font = '14px monospace';
-        drops.forEach((y, i) => {
-            const char = chars[Math.floor(Math.random() * chars.length)];
-            ctx.fillText(char, i * 14, y * 14);
-            if (y * 14 > c.height && Math.random() > 0.975) drops[i] = 0;
-            drops[i]++;
-        });
-    }
-    setInterval(draw, 50);
-    window.addEventListener('resize', () => { c.width = innerWidth; c.height = innerHeight; });
-    </script>
-
+     </footer>
 </body>
 </html>   
+
