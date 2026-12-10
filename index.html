@@ -3,43 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joe Akash A - Home</title>
-    <!-- Paste your Google Site Verification meta tag below -->
+    <title>JOE AKASH A — // PROFILE</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Top Navigation Bar -->
+    <!-- MATRIX RAIN BACKGROUND -->
+    <canvas id="matrix"></canvas>
+
+    <!-- NAVBAR -->
     <nav>
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About & Skills</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="contact.html">Contact</a>
+        <div class="logo">JOE//AKASH</div>
+        <div>
+            <a href="index.html" class="active">HOME</a>
+            <a href="about.html">SKILLS</a>
+            <a href="achievements.html">ACHIEVEMENTS</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
     </nav>
 
-    <!-- Header: Left Info & Right Small Photo -->
+    <!-- HERO / HEADER -->
     <header class="profile-header">
         <div class="header-left">
-            <h1>JOE AKASH A</h1>
-            <p class="tagline">Cyber Security beginner | District Chess Champion | Certified Martial Artist</p>
+            <h1 class="hero-title">JOE AKASH A</h1>
+            <p class="tagline">// Cyber Security | District Chess Champion | Certified Karate</p>
             <div class="contact-info">
-                📍 Ramanathapuram, Tamil Nadu | ✉️ <a href="mailto:joeakasha2009@gmail.com">joeakasha2009@gmail.com</a>
+                <span>📍 Ramanathapuram, TN</span>
+                <span>✉️ <a href="mailto:joeakasha2009@gmail.com">joeakasha2009@gmail.com</a></span>
             </div>
         </div>
         <div class="header-right">
-            <!-- Replace myphoto.jpg with your uploaded photo filename -->
             <img src="photo.jpg" alt="Joe Akash A">
         </div>
     </header>
 
-    <!-- Main Content -->
+    <!-- MAIN CONTENT -->
     <div class="container">
-        <div class="card">
-            <h2>👨‍💻 Professional Summary</h2>
-            <p>Enthusiastic and adaptable individual with a strong academic foundation in <strong>Computer Science (Higher Secondary Computer Maths Group)</strong>. Certified in Karate and Chess, demonstrating strict discipline and dedication. Skilled in basic laptop usage, English data entry, and internet research.</p>
-            <a href="about.html" class="btn">View Skills & Education</a>
+
+        <div class="divider"></div>
+
+        <!-- TERMINAL INTRO -->
+        <div class="terminal">
+            <div class="log-line">> initializing profile v1.0 ... <span class="ok">[OK]</span></div>
+            <div class="log-line">> identity: JOE AKASH A ... <span class="ok">[VERIFIED]</span></div>
+            <div class="log-line">> location: Ramanathapuram, TN ... <span class="ok">[LOCKED]</span></div>
+            <div class="log-line">> threat level: <span class="warn">BEGINNER</span></div>
+            <div class="log-line">> status: LOADING SKILLS ...</div>
         </div>
+
+        <div class="divider"></div>
+
+        <!-- SUMMARY CARD -->
+        <div class="card">
+            <h3>// PROFESSIONAL SUMMARY</h3>
+            <p>Enthusiastic and adaptable individual with a strong academic foundation in
+            <strong>Computer Science (Higher Secondary — Computer Maths Group)</strong>.
+            Certified in Karate and Chess, demonstrating strict discipline and dedication
+            to continuous improvement.</p>
+            <br>
+            <a href="about.html" class="btn">VIEW SKILLS & EDUCATION</a>
+        </div>
+
+        <!-- QUICK STATS -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-icon">♟️</span>
+                <span class="stat-label">DISTRICT CHAMPION</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-icon">🥋</span>
+                <span class="stat-label">CERTIFIED KARATE</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-icon">🔐</span>
+                <span class="stat-label">CYBER SECURITY</span>
+            </div>
+        </div>
+
     </div>
 
+    <!-- FOOTER -->
+    <footer>
+        <p><span>JOE//AKASH</span> &copy; 2026 — All systems operational</p>
+        <p class="footer-sub">// No logs. No traces.</p>
+    </footer>
+
+    <!-- MATRIX RAIN SCRIPT -->
+    <script>
+    const c = document.getElementById('matrix');
+    const ctx = c.getContext('2d');
+    c.width = innerWidth; c.height = innerHeight;
+    const chars = '01アカサタナハマヤラワ$#@%&';
+    const cols = c.width / 14;
+    const drops = Array(Math.floor(cols)).fill(1);
+
+    function draw() {
+        ctx.fillStyle = 'rgba(10,10,10,0.05)';
+        ctx.fillRect(0, 0, c.width, c.height);
+        ctx.fillStyle = '#ff0033';
+        ctx.font = '14px monospace';
+        drops.forEach((y, i) => {
+            const char = chars[Math.floor(Math.random() * chars.length)];
+            ctx.fillText(char, i * 14, y * 14);
+            if (y * 14 > c.height && Math.random() > 0.975) drops[i] = 0;
+            drops[i]++;
+        });
+    }
+    setInterval(draw, 50);
+    window.addEventListener('resize', () => { c.width = innerWidth; c.height = innerHeight; });
+    </script>
+
 </body>
-</html>
+</html>   
